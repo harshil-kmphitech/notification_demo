@@ -16,7 +16,6 @@ migrate_working_dir/
 *.iml
 *.ipr
 *.iws
-.vscode/
 .idea/
 .kotlin/
 
@@ -48,3 +47,5 @@ app.*.map.json
 /android/app/release
 
 pubspec.lock
+config.bat
+node_modules
